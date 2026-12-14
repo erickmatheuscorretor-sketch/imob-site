@@ -55,10 +55,10 @@ cp .env.example .env.local
 
 ### 2.1. Criar projeto e obter credenciais
 1. Acesse [supabase.com](https://supabase.com) e crie um novo projeto.
-2. Em **Project Settings → API**, copie:
-   - `Project URL` → `NEXT_PUBLIC_SUPABASE_URL`
-   - `anon public key` → `NEXT_PUBLIC_SUPABASE_ANON_KEY`
-   - `service_role secret key` → `SUPABASE_SERVICE_ROLE_KEY` *(nunca exponha esta chave no navegador ou em commits)*.
+2. Em **Project Settings → API Keys**, copie:
+   - `Project URL` (em **Project Settings → Data API** ou **API Keys**) → `NEXT_PUBLIC_SUPABASE_URL`
+   - `Publishable key` (`sb_publishable_...`) → `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`
+   - `Secret key` (`sb_secret_...`) → `SUPABASE_SECRET_KEY` *(nunca exponha esta chave no navegador ou em commits)*.
 
 ### 2.2. Executar a Migration SQL (Tabelas, RLS e Storage)
 1. No painel do Supabase, abra **SQL Editor**.
@@ -99,8 +99,8 @@ values (
 NEXT_PUBLIC_SITE_URL=http://localhost:3000
 
 NEXT_PUBLIC_SUPABASE_URL=https://SEU-PROJETO.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=sua-chave-anon-publica
-SUPABASE_SERVICE_ROLE_KEY=sua-chave-service-role-privada-apenas-servidor
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_COLE_AQUI_SUA_CHAVE_PUBLICAVEL
+SUPABASE_SECRET_KEY=sb_secret_COLE_AQUI_SUA_CHAVE_SECRETA
 
 # Opcional: exibe o e-mail no rodapé e na Política de Privacidade apenas se preenchido
 NEXT_PUBLIC_CONTACT_EMAIL=
